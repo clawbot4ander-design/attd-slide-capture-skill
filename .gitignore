@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.mp4
+*.mov
+*.mkv
+*.m3u8
+*.ts
+*.jpg
+*.jpeg
+*.png
+vimeo_media_urls.*
+download_1080p_ffmpeg.sh
+attd2026_slide_captures*/
+slides_left_16x9*/

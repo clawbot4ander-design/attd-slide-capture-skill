@@ -1,0 +1,4 @@
+interface:
+  display_name: "ATTD Slide Capture"
+  short_description: "Capture VOD slides, prune duplicates"
+  default_prompt: "Use this skill to collect conference VOD media URLs, capture slide frames from the left 16:9 PowerPoint pane on transitions, and prune highly similar captures to the best 2-3 images per slide state."
